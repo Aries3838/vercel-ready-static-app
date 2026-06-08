@@ -1,0 +1,13 @@
+{
+  "name": "vercel-ready-static-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal static app configured for Vercel deployment.",
+  "scripts": {
+    "build": "node scripts/verify-static.js",
+    "test": "node scripts/verify-static.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
